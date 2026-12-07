@@ -1,0 +1,1 @@
+https://www.figma.com/design/h1f85e7C668Pvx8K1hEb7K/Exerci%C8%9Biu-Profil?node-id=0-1&t=6rLAMAva19pTSdEo-1
